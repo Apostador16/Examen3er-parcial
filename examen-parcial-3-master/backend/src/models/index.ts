@@ -1,0 +1,15 @@
+import User from "./User.ts";
+import Product from "./Product.ts";
+import Category from "./Category.ts";
+import { Offer } from './Offer';
+
+
+Category.hasMany(Product, { foreignKey: 'categoryId' });
+Product.belongsTo(Category, { foreignKey: 'categoryId' });
+
+
+// Category.hasMany(Product, {foreignKey:'categoryId'});
+// Product.belongsTo(Category, {foreignKey: 'categoryId'})
+
+
+export { User, Category, Product, Offer };
